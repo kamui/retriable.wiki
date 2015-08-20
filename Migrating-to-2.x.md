@@ -31,7 +31,7 @@ end
 In 2.x, the equivalent would be:
 
 ```ruby
-Retriable.retriable tries: 4, base_interval: 1.0, multiplier: 2.0, rand_factor: 0.0} do
+Retriable.retriable tries: 4, base_interval: 1.0, multiplier: 2.0, rand_factor: 0.0 do
   # code here...
 end
 ```
